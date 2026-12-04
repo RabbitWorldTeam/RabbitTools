@@ -41,7 +41,7 @@ public class ModItems
     public static final DeferredItem<BuildingWrenchItem> BUILDING_WRENCH = ITEMS.register("building_wrench",
             () -> new BuildingWrenchItem(new Item.Properties().stacksTo(1)));
     public static final DeferredItem<MasonryTrowelItem> MASONRY_TROWEL = ITEMS.register("masonry_trowel",
-            () -> new MasonryTrowelItem(new Item.Properties().durability(500)));
+            () -> new MasonryTrowelItem(new Item.Properties().durability(1000)));
     public static final DeferredItem<MeasuringTapeItem> MEASURING_TAPE = ITEMS.register("measuring_tape",
             () -> new MeasuringTapeItem(new Item.Properties().stacksTo(1)));
     public static final DeferredItem<PaintbrushItem> PAINTBRUSH = ITEMS.register("paintbrush",

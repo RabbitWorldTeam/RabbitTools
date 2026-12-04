@@ -46,6 +46,7 @@ public class RabbitTools {
     public RabbitTools(IEventBus eventBus, ModContainer container, Dist dist) {
         instance = this;
         com.tr4nce.rabbittools.item.HammerItems.register(eventBus);
+        com.tr4nce.rabbittools.torch.ProtectionTorches.register(eventBus);
 
         containerManager = new ContainerManager();
         undoHistory = new UndoHistory();

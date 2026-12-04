@@ -1,0 +1,76 @@
+{
+  "ambientocclusion": false,
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "torch": "rabbittools:item/giant_torch",
+    "particle": "#torch"
+  },
+  "elements": [
+    {
+      "from": [
+        5.5,
+        0,
+        8
+      ],
+      "to": [
+        10.5,
+        12,
+        8
+      ],
+      "shade": false,
+      "faces": {
+        "north": {
+          "uv": [
+            5,
+            4,
+            10,
+            16
+          ],
+          "texture": "#torch"
+        },
+        "south": {
+          "uv": [
+            5,
+            4,
+            10,
+            16
+          ],
+          "texture": "#torch"
+        }
+      }
+    },
+    {
+      "from": [
+        8,
+        0,
+        5.5
+      ],
+      "to": [
+        8,
+        12,
+        10.5
+      ],
+      "shade": false,
+      "faces": {
+        "east": {
+          "uv": [
+            5,
+            4,
+            10,
+            16
+          ],
+          "texture": "#torch"
+        },
+        "west": {
+          "uv": [
+            5,
+            4,
+            10,
+            16
+          ],
+          "texture": "#torch"
+        }
+      }
+    }
+  ]
+}

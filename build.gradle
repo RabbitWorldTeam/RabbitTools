@@ -9,6 +9,23 @@ base { archivesName = "rabbittools-${minecraft_version}-neoforge" }
 java.toolchain.languageVersion = JavaLanguageVersion.of(21)
 java { withSourcesJar() }
 
+repositories {
+    maven {
+        url = 'https://api.modrinth.com/maven'
+        content { includeModule('maven.modrinth', 'jade') }
+    }
+}
+
+dependencies {
+    def localJadeJar = providers.gradleProperty('localJadeJar')
+    if (localJadeJar.isPresent()) {
+        compileOnly files(localJadeJar.get())
+        runtimeOnly files(localJadeJar.get())
+    } else {
+        compileOnly 'maven.modrinth:jade:15.10.0+neoforge'
+    }
+}
+
 neoForge {
     version = '21.1.265'
     runs {

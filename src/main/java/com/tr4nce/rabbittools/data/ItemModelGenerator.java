@@ -8,6 +8,7 @@ import net.neoforged.neoforge.common.data.ExistingFileHelper;
 import net.neoforged.neoforge.registries.DeferredHolder;
 import com.tr4nce.rabbittools.RabbitTools;
 import com.tr4nce.rabbittools.items.ModItems;
+import com.tr4nce.rabbittools.torch.ProtectionTorchBlock;
 
 import javax.annotation.Nonnull;
 
@@ -22,6 +23,7 @@ public class ItemModelGenerator extends ItemModelProvider
         for(DeferredHolder<Item, ? extends Item> itemObject : ModItems.ITEMS.getEntries()) {
             Item item = itemObject.get();
             String name = itemObject.getId().getPath();
+            if (item instanceof BlockItem blockItem && blockItem.getBlock() instanceof ProtectionTorchBlock) continue;
 
             if(item instanceof ICustomItemModel)
                 ((ICustomItemModel) item).generateCustomItemModel(this, name);

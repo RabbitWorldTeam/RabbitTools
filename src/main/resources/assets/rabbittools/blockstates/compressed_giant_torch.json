@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "rabbittools:block/compressed_giant_torch"
+    }
+  }
+}

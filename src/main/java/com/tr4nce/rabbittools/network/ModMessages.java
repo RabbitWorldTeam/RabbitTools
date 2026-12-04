@@ -15,6 +15,7 @@ public final class ModMessages {
 
     public static void registerPayloads(final RegisterPayloadHandlersEvent event) {
         final PayloadRegistrar registrar = event.registrar(MODID);
+        com.tr4nce.rabbittools.torch.SaveTorchRange.register(registrar);
 
         registrar.playToClient(PacketUndoBlocks.ID, PacketUndoBlocks.CODEC, PacketUndoBlocks.Handler::handle);
         registrar.playToClient(PacketRefreshModelData.ID, PacketRefreshModelData.CODEC, PacketRefreshModelData.Handler::handle);

@@ -1,6 +1,9 @@
 package com.tr4nce.rabbittools.items.tool;
 
 import com.tr4nce.rabbittools.RabbitTools;
+import net.minecraft.world.item.TooltipFlag;
+import net.minecraft.network.chat.Component;
+import net.minecraft.ChatFormatting;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.tags.BlockTags;
 import net.minecraft.world.InteractionHand;
@@ -43,6 +46,12 @@ public final class MasonryTrowelItem extends Item {
 
     public MasonryTrowelItem(Properties properties) {
         super(properties);
+    }
+
+    @Override
+    public void appendHoverText(ItemStack stack, TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
+        super.appendHoverText(stack, context, tooltip, flag);
+        tooltip.add(Component.translatable("tooltip.rabbittools.masonry_trowel.usage").withStyle(ChatFormatting.GRAY));
     }
 
     @Override

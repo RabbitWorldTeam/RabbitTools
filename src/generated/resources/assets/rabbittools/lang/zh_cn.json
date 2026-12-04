@@ -73,6 +73,8 @@
   "item.rabbittools.stone_wand": "石制手杖",
   "item.rabbittools.travel_staff.disabled": "传送手杖已被管理员禁用。",
   "item.rabbittools.travel_staff.invalid_target": "该方向没有可到达的安全落点。",
+  "tooltip.rabbittools.travel_staff.usage": "潜行时右键，传送到视线方向上的安全落点。",
+  "tooltip.rabbittools.travel_staff.stats": "传送距离：%s 格 · 冷却：%s 秒",
   "item.rabbittools.void_sack": "虚空袋",
   "item.rabbittools.void_sack.activated": "虚空袋已启用",
   "item.rabbittools.void_sack.active": "§a已启用 §7(按 §6%1$s§7 切换)",
@@ -172,5 +174,14 @@
   "tooltip.rabbittools.torch.usage": "直立放置后，右键打开范围设置和预览。",
   "tooltip.rabbittools.torch.permission": "只有放置者可以保存设置。",
   "tooltip.rabbittools.torch.default_range": "默认范围：%s × %s，向上 %s 格、向下 %s 格",
-  "tooltip.rabbittools.torch.max_range": "最大范围：%s × %s，向上和向下各 %s 格"
+  "tooltip.rabbittools.torch.max_range": "最大范围：%s × %s，向上和向下各 %s 格",
+  "tooltip.rabbittools.screwdriver.usage": "右键切换并锁定楼梯形状，或切换栅栏、墙和铁栏杆的连接。",
+  "tooltip.rabbittools.screwdriver.detail": "潜行右键恢复自动变形或连接。",
+  "tooltip.rabbittools.building_wrench.usage": "瞄准方块上的方向网格，右键调整朝向。",
+  "tooltip.rabbittools.building_wrench.detail": "潜行右键翻转楼梯、台阶和活板门的上下位置，或切换门的铰链侧。",
+  "tooltip.rabbittools.masonry_trowel.usage": "右键从快捷栏随机选取并放置支持的建材，如石材、木板、陶瓦和混凝土。",
+  "tooltip.rabbittools.measuring_tape.usage": "依次右键两个方块，测量选区尺寸。",
+  "tooltip.rabbittools.measuring_tape.detail": "潜行右键清除测量。",
+  "tooltip.rabbittools.paintbrush.usage": "潜行右键打开调色盘，装入染料并选色。",
+  "tooltip.rabbittools.paintbrush.detail": "右键给羊毛、地毯、陶瓦或混凝土上色。"
 }

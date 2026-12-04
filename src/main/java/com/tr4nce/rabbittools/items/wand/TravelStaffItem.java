@@ -4,6 +4,7 @@ import com.tr4nce.rabbittools.data.ICustomItemModel;
 import com.tr4nce.rabbittools.data.ItemModelGenerator;
 import com.tr4nce.rabbittools.items.ModItems;
 import com.tr4nce.rabbittools.world.TravelStaffSettings;
+import net.minecraft.ChatFormatting;
 import net.minecraft.core.BlockPos;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerLevel;
@@ -19,6 +20,7 @@ import net.minecraft.world.entity.Pose;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.TooltipFlag;
 import net.minecraft.world.item.context.UseOnContext;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Blocks;
@@ -29,6 +31,8 @@ import net.minecraft.world.phys.shapes.CollisionContext;
 import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.neoforge.event.entity.EntityTeleportEvent;
 import org.jetbrains.annotations.Nullable;
+
+import java.util.List;
 
 public final class TravelStaffItem extends Item implements ICustomItemModel {
     private static final int COOLDOWN_TICKS = 60;
@@ -43,6 +47,14 @@ public final class TravelStaffItem extends Item implements ICustomItemModel {
         super(properties);
         this.range = range;
         this.repairMaterial = repairMaterial;
+    }
+
+    @Override
+    public void appendHoverText(ItemStack stack, TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
+        super.appendHoverText(stack, context, tooltip, flag);
+        tooltip.add(Component.translatable("tooltip.rabbittools.travel_staff.usage").withStyle(ChatFormatting.GRAY));
+        tooltip.add(Component.translatable("tooltip.rabbittools.travel_staff.stats", range, COOLDOWN_TICKS / 20)
+                .withStyle(ChatFormatting.DARK_GRAY));
     }
 
     @Override

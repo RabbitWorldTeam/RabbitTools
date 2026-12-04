@@ -1,6 +1,9 @@
 package com.tr4nce.rabbittools.items.tool;
 
 import com.tr4nce.rabbittools.registry.ModSounds;
+import net.minecraft.world.item.TooltipFlag;
+import net.minecraft.network.chat.Component;
+import net.minecraft.ChatFormatting;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.core.FrontAndTop;
@@ -27,9 +30,18 @@ import net.minecraft.world.level.block.state.properties.Half;
 import net.minecraft.world.level.block.state.properties.SlabType;
 import net.minecraft.world.level.block.state.properties.Property;
 
+import java.util.List;
+
 public class BuildingWrenchItem extends Item {
     public BuildingWrenchItem(Properties properties) {
         super(properties);
+    }
+
+    @Override
+    public void appendHoverText(ItemStack stack, TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
+        super.appendHoverText(stack, context, tooltip, flag);
+        tooltip.add(Component.translatable("tooltip.rabbittools.building_wrench.usage").withStyle(ChatFormatting.GRAY));
+        tooltip.add(Component.translatable("tooltip.rabbittools.building_wrench.detail").withStyle(ChatFormatting.DARK_GRAY));
     }
 
     @Override

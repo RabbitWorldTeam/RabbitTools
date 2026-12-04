@@ -3,6 +3,9 @@ package com.tr4nce.rabbittools.items.tool;
 import com.tr4nce.rabbittools.registry.ModSounds;
 import com.tr4nce.rabbittools.world.ConnectionCuts;
 import com.tr4nce.rabbittools.world.StairShapeLocks;
+import net.minecraft.world.item.TooltipFlag;
+import net.minecraft.network.chat.Component;
+import net.minecraft.ChatFormatting;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.server.level.ServerLevel;
@@ -16,6 +19,7 @@ import net.minecraft.world.level.block.StairBlock;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.StairsShape;
 
+import java.util.List;
 import java.util.ArrayList;
 
 public class ScrewdriverItem extends Item {
@@ -26,6 +30,13 @@ public class ScrewdriverItem extends Item {
 
     public ScrewdriverItem(Properties properties) {
         super(properties);
+    }
+
+    @Override
+    public void appendHoverText(ItemStack stack, TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
+        super.appendHoverText(stack, context, tooltip, flag);
+        tooltip.add(Component.translatable("tooltip.rabbittools.screwdriver.usage").withStyle(ChatFormatting.GRAY));
+        tooltip.add(Component.translatable("tooltip.rabbittools.screwdriver.detail").withStyle(ChatFormatting.DARK_GRAY));
     }
 
     public static BlockState nextShape(BlockState state) {

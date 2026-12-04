@@ -73,6 +73,8 @@
   "item.rabbittools.stone_wand": "Stone Wand",
   "item.rabbittools.travel_staff.disabled": "Travel staffs are disabled by an administrator.",
   "item.rabbittools.travel_staff.invalid_target": "No safe landing spot in that direction.",
+  "tooltip.rabbittools.travel_staff.usage": "Sneak and right-click to teleport to a safe spot in the direction you face.",
+  "tooltip.rabbittools.travel_staff.stats": "Range: %s blocks · Cooldown: %s s",
   "item.rabbittools.void_sack": "Void Sack",
   "item.rabbittools.void_sack.activated": "Void Sack activated",
   "item.rabbittools.void_sack.active": "§aActive §7(press §6%1$s§7 to toggle)",
@@ -173,5 +175,14 @@
   "tooltip.rabbittools.torch.usage": "Place upright. Right-click to set or preview the area.",
   "tooltip.rabbittools.torch.permission": "Only the placer can save changes.",
   "tooltip.rabbittools.torch.default_range": "Default: %s × %s, up %s and down %s blocks",
-  "tooltip.rabbittools.torch.max_range": "Maximum: %s × %s, up and down %s blocks each"
+  "tooltip.rabbittools.torch.max_range": "Maximum: %s × %s, up and down %s blocks each",
+  "tooltip.rabbittools.screwdriver.usage": "Right-click to cycle and lock stair shapes or change fence, wall and iron bar connections.",
+  "tooltip.rabbittools.screwdriver.detail": "Sneak and right-click to restore automatic shaping or connections.",
+  "tooltip.rabbittools.building_wrench.usage": "Aim at the direction grid and right-click to change the block's facing.",
+  "tooltip.rabbittools.building_wrench.detail": "Sneak and right-click to flip stairs, slabs or trapdoors, or swap a door's hinge side.",
+  "tooltip.rabbittools.masonry_trowel.usage": "Right-click to place a random supported block from your hotbar, such as stone, planks, terracotta or concrete.",
+  "tooltip.rabbittools.measuring_tape.usage": "Right-click two blocks in order to measure the selected area.",
+  "tooltip.rabbittools.measuring_tape.detail": "Sneak and right-click to clear the measurement.",
+  "tooltip.rabbittools.paintbrush.usage": "Sneak and right-click to open the palette, load dye and choose a color.",
+  "tooltip.rabbittools.paintbrush.detail": "Right-click wool, carpet, terracotta or concrete to recolor it."
 }

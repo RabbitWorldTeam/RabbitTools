@@ -2,6 +2,8 @@ package com.tr4nce.rabbittools.items.tool;
 
 import com.tr4nce.rabbittools.RabbitTools;
 import com.tr4nce.rabbittools.component.ModDataComponents;
+import net.minecraft.world.item.TooltipFlag;
+import net.minecraft.ChatFormatting;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.nbt.Tag;
@@ -29,6 +31,7 @@ import net.neoforged.neoforge.common.CommonHooks;
 import net.neoforged.neoforge.event.entity.player.UseItemOnBlockEvent;
 import org.jetbrains.annotations.Nullable;
 
+import java.util.List;
 import java.util.Map;
 
 @EventBusSubscriber(modid = RabbitTools.MODID)
@@ -42,6 +45,13 @@ public final class PaintbrushItem extends Item {
 
     public PaintbrushItem(Properties properties) {
         super(properties.component(ModDataComponents.PAINTBRUSH_DATA.get(), new CompoundTag()));
+    }
+
+    @Override
+    public void appendHoverText(ItemStack stack, TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
+        super.appendHoverText(stack, context, tooltip, flag);
+        tooltip.add(Component.translatable("tooltip.rabbittools.paintbrush.usage").withStyle(ChatFormatting.GRAY));
+        tooltip.add(Component.translatable("tooltip.rabbittools.paintbrush.detail").withStyle(ChatFormatting.DARK_GRAY));
     }
 
     @Override

@@ -4,6 +4,7 @@ import com.tr4nce.rabbittools.items.tool.BuildingWrenchItem;
 import com.tr4nce.rabbittools.items.tool.MasonryTrowelItem;
 import com.tr4nce.rabbittools.items.tool.MeasuringTapeItem;
 import com.tr4nce.rabbittools.items.tool.PaintbrushItem;
+import com.tr4nce.rabbittools.items.tool.PortableWorkstationItem;
 import com.tr4nce.rabbittools.items.tool.ScrewdriverItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Items;
@@ -46,6 +47,22 @@ public class ModItems
             () -> new MeasuringTapeItem(new Item.Properties().stacksTo(1)));
     public static final DeferredItem<PaintbrushItem> PAINTBRUSH = ITEMS.register("paintbrush",
             () -> new PaintbrushItem(new Item.Properties().stacksTo(1)));
+
+    public static final DeferredItem<PortableWorkstationItem> PORTABLE_CRAFTING_TABLE = ITEMS.register("portable_crafting_table",
+            () -> new PortableWorkstationItem(PortableWorkstationItem.Station.CRAFTING_TABLE));
+    public static final DeferredItem<PortableWorkstationItem> PORTABLE_ANVIL = ITEMS.register("portable_anvil",
+            () -> new PortableWorkstationItem(PortableWorkstationItem.Station.ANVIL));
+    public static final DeferredItem<PortableWorkstationItem> PORTABLE_LOOM = ITEMS.register("portable_loom",
+            () -> new PortableWorkstationItem(PortableWorkstationItem.Station.LOOM));
+    public static final DeferredItem<PortableWorkstationItem> PORTABLE_GRINDSTONE = ITEMS.register("portable_grindstone",
+            () -> new PortableWorkstationItem(PortableWorkstationItem.Station.GRINDSTONE));
+    public static final DeferredItem<PortableWorkstationItem> PORTABLE_CARTOGRAPHY_TABLE = ITEMS.register("portable_cartography_table",
+            () -> new PortableWorkstationItem(PortableWorkstationItem.Station.CARTOGRAPHY_TABLE));
+    public static final DeferredItem<PortableWorkstationItem> PORTABLE_STONECUTTER = ITEMS.register("portable_stonecutter",
+            () -> new PortableWorkstationItem(PortableWorkstationItem.Station.STONECUTTER));
+    public static final DeferredItem<PortableWorkstationItem> PORTABLE_SMITHING_TABLE = ITEMS.register("portable_smithing_table",
+            () -> new PortableWorkstationItem(PortableWorkstationItem.Station.SMITHING_TABLE));
+
     public static final DeferredItem<Item> BUILDING_COMPONENT = ITEMS.register("building_component",
             () -> new Item(new Item.Properties()));
     public static final DeferredItem<Item> PRECISION_BUILDING_COMPONENT = ITEMS.register("precision_building_component",

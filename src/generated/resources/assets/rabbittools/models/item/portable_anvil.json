@@ -1,0 +1,20 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "rabbittools:item/portable_anvil"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "damage": 0.33333334
+      },
+      "model": "rabbittools:item/portable_chipped_anvil"
+    },
+    {
+      "predicate": {
+        "damage": 0.6666667
+      },
+      "model": "rabbittools:item/portable_damaged_anvil"
+    }
+  ]
+}

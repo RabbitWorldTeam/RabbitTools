@@ -46,11 +46,28 @@ public class RecipeGenerator extends RecipeProvider {
         travelStaffRecipe(output, ModItems.DIAMOND_TRAVEL_STAFF.get(), ModItems.DIAMOND_WAND_HEAD.get());
         travelStaffRecipe(output, ModItems.NETHERITE_TRAVEL_STAFF.get(), ModItems.NETHERITE_WAND_HEAD.get());
         builderToolRecipes(output);
+        portableWorkstationRecipe(output, Items.CRAFTING_TABLE, ModItems.PORTABLE_CRAFTING_TABLE.get());
+        portableWorkstationRecipe(output, Items.ANVIL, ModItems.PORTABLE_ANVIL.get());
+        portableWorkstationRecipe(output, Items.LOOM, ModItems.PORTABLE_LOOM.get());
+        portableWorkstationRecipe(output, Items.GRINDSTONE, ModItems.PORTABLE_GRINDSTONE.get());
+        portableWorkstationRecipe(output, Items.CARTOGRAPHY_TABLE, ModItems.PORTABLE_CARTOGRAPHY_TABLE.get());
+        portableWorkstationRecipe(output, Items.STONECUTTER, ModItems.PORTABLE_STONECUTTER.get());
+        portableWorkstationRecipe(output, Items.SMITHING_TABLE, ModItems.PORTABLE_SMITHING_TABLE.get());
         componentRecipes(output);
         wandHeadRecipes(output);
         voidSackRecipe(output);
 
         specialRecipe(output, ModRecipes.WAND_UPGRADE.get());
+    }
+
+    private void portableWorkstationRecipe(RecipeOutput output, ItemLike workstation, ItemLike portable) {
+        ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, portable)
+                .define('W', workstation)
+                .define('S', Items.STICK)
+                .pattern(" W")
+                .pattern("S ")
+                .unlockedBy("has_workstation", has(workstation))
+                .save(output);
     }
 
     private void builderToolRecipes(RecipeOutput output) {

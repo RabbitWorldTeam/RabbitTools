@@ -184,5 +184,14 @@
   "tooltip.rabbittools.measuring_tape.usage": "Right-click two blocks in order to measure the selected area.",
   "tooltip.rabbittools.measuring_tape.detail": "Sneak and right-click to clear the measurement.",
   "tooltip.rabbittools.paintbrush.usage": "Sneak and right-click to open the palette, load dye and choose a color.",
-  "tooltip.rabbittools.paintbrush.detail": "Right-click wool, carpet, terracotta or concrete to recolor it."
+  "tooltip.rabbittools.paintbrush.detail": "Right-click wool, carpet, terracotta or concrete to recolor it.",
+  "item.rabbittools.portable_crafting_table": "Portable Crafting Table",
+  "item.rabbittools.portable_anvil": "Portable Anvil",
+  "item.rabbittools.portable_loom": "Portable Loom",
+  "item.rabbittools.portable_grindstone": "Portable Grindstone",
+  "item.rabbittools.portable_cartography_table": "Portable Cartography Table",
+  "item.rabbittools.portable_stonecutter": "Portable Stonecutter",
+  "item.rabbittools.portable_smithing_table": "Portable Smithing Table",
+  "tooltip.rabbittools.portable_workstation.use": "Right-click while holding to open the workstation.",
+  "tooltip.rabbittools.portable_workstation.anvil": "Each use has a 12% chance to wear it down. Breaks after three stages of wear."
 }

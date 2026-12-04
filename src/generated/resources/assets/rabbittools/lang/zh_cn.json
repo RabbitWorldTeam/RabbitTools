@@ -183,5 +183,14 @@
   "tooltip.rabbittools.measuring_tape.usage": "依次右键两个方块，测量选区尺寸。",
   "tooltip.rabbittools.measuring_tape.detail": "潜行右键清除测量。",
   "tooltip.rabbittools.paintbrush.usage": "潜行右键打开调色盘，装入染料并选色。",
-  "tooltip.rabbittools.paintbrush.detail": "右键给羊毛、地毯、陶瓦或混凝土上色。"
+  "tooltip.rabbittools.paintbrush.detail": "右键给羊毛、地毯、陶瓦或混凝土上色。",
+  "item.rabbittools.portable_crafting_table": "手持工作台",
+  "item.rabbittools.portable_anvil": "手持铁砧",
+  "item.rabbittools.portable_loom": "手持织布机",
+  "item.rabbittools.portable_grindstone": "手持砂轮",
+  "item.rabbittools.portable_cartography_table": "手持制图台",
+  "item.rabbittools.portable_stonecutter": "手持切石机",
+  "item.rabbittools.portable_smithing_table": "手持锻造台",
+  "tooltip.rabbittools.portable_workstation.use": "手持时右键打开界面。",
+  "tooltip.rabbittools.portable_workstation.anvil": "每次使用有 12% 概率磨损，磨损三次后损坏。"
 }

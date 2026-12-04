@@ -27,9 +27,9 @@ public final class ProtectionTorches {
             DeferredRegister.create(Registries.BLOCK_ENTITY_TYPE, RabbitTools.MODID);
 
     public static final DeferredBlock<ProtectionTorchBlock> GIANT = BLOCKS.register("giant_torch",
-            () -> new ProtectionTorchBlock(32, 2.5, 12, BlockBehaviour.Properties.ofFullCopy(Blocks.TORCH)));
+            () -> new ProtectionTorchBlock(32, 1.2, 12, BlockBehaviour.Properties.ofFullCopy(Blocks.TORCH)));
     public static final DeferredBlock<ProtectionTorchBlock> COMPRESSED = BLOCKS.register("compressed_giant_torch",
-            () -> new ProtectionTorchBlock(64, 3, 15, BlockBehaviour.Properties.ofFullCopy(Blocks.TORCH)));
+            () -> new ProtectionTorchBlock(64, 1.5, 15, BlockBehaviour.Properties.ofFullCopy(Blocks.TORCH)));
     static final DeferredHolder<BlockEntityType<?>, BlockEntityType<ProtectionTorchEntity>> BLOCK_ENTITY =
             BLOCK_ENTITIES.register("protection_torch", () ->
                     BlockEntityType.Builder.of(ProtectionTorchEntity::new, GIANT.get(), COMPRESSED.get()).build(null));

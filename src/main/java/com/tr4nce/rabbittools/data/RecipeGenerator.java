@@ -62,6 +62,16 @@ public class RecipeGenerator extends RecipeProvider {
                 .unlockedBy("has_iron", has(Items.IRON_INGOT))
                 .save(output);
 
+        ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, ModItems.SCREWDRIVER.get())
+                .define('N', Items.IRON_NUGGET)
+                .define('I', Items.IRON_INGOT)
+                .define('S', Items.STICK)
+                .pattern("  N")
+                .pattern(" I ")
+                .pattern("S  ")
+                .unlockedBy("has_iron", has(Items.IRON_INGOT))
+                .save(output);
+
         ShapedRecipeBuilder.shaped(RecipeCategory.TOOLS, ModItems.MASONRY_TROWEL.get())
                 .define('I', Items.IRON_INGOT)
                 .define('S', Items.STICK)
